@@ -1,5 +1,5 @@
-# 프로젝트 이름 Backend Wiki
-a
+# 마롱 Backend Wiki
+
 ### [서비스 바로가기](여기에_서비스_URL_삽입)
 [Backend Repository](여기에_백엔드_레포_URL_삽입)
 
@@ -17,74 +17,81 @@ a
 <br />
 
 ## 개발 일정
-| 기간 | 주요 작업 |
-|------|-------------|
-| MM/DD ~ | 작업 내용 작성 |
+
+| 기간            | 주요 작업                        |
+|---------------|------------------------------|
+| 03/31 ~ 04/13 | 프로젝트 기획 및 요구사항 정의            |
+| 04/14 ~ 04/27 | ERD 설계 및 초기 모델링 및 API 명세서 작성 |
+| 04/28 ~ 05/12 | MVP 개발 (회원가입, 로그인, 마니또 매칭 등) |
+| 05/13 ~ 05/18 | 미션 생성 및 지도, 피드 생성 로직 구현      |
+| 05/19 ~ 06/15 | 마이페이지 구현 및 피드백 수집            |
+| 06/16 ~ 06/22 | 그룹 관련 로직 구현                  |
+| 06/23 ~ 07/06 | 랭킹 기능 관련 로직 구현               |
+| 07/07 ~ 07/13 | Q&A, 최적화, 트러블 슈팅             |
+| 07/14 ~ 07/27 | 최종 테스트 및 버그 수정 후 정식 배포       |
+| 07/30 ~ 08/01 | 최종 발표                        |
 
 <br />
 
 ## 컨벤션 룰
 
 ### 1. 코드 스타일 가이드
-> 예시 <br>
-1. EditorConfig 설정
 
-설정 항목 | 값 | 설명
--- | -- | --
-charset | utf-8 | 
-end_of_line | lf | 
-indent_style | space | 
-insert_final_newline | true | 
-trim_trailing_whitespace | true | 
-max_line_length | 120 | 
+| 설정 항목 | 값 | 설명 |
+| --- | --- | --- |
+| charset | utf-8 | UTF-8 인코딩 사용 |
+| end_of_line | lf | Line Feed 사용 |
+| indent_style | space | 탭 대신 스페이스 사용 |
+| insert_final_newline | true | 파일 마지막에 개행 추가 |
+| trim_trailing_whitespace | true | 줄 끝 공백 제거 |
+| max_line_length | 120 | 한 줄 최대 길이 제한 |
 
 ### 2. CheckStyle 설정
-> 예시 <br>
 
-항목 | 규칙
--- | --
-클래스명 | 
-변수명 및 메서드명 | 
-상수명 | 
-패키지명 | 
-탭 사용 | 
-줄 바꿈 | 
-최대 라인 길이 | 
-제어문 블록 {} | 
-연산자 배치 | 
-import 순서 | 
-주석 스타일 | 
+| 항목 | 규칙 |
+| --- | --- |
+| 클래스명 | PascalCase |
+| 변수명 및 메서드명 | camelCase |
+| 상수명 | UPPER_CASE |
+| 패키지명 | 소문자 + 점(.) 구분 |
+| 탭 사용 | 사용 안함 (스페이스 사용) |
+| 줄 바꿈 | Unix 스타일 (LF) |
+| 최대 라인 길이 | 120자 |
+| 제어문 블록 {} | 항상 사용 |
+| 연산자 배치 | 줄 끝에 위치 |
+| import 순서 | java > javax > 외부 라이브러리 > 내부 |
+| 주석 스타일 | JavaDoc 우선, inline 주석 최소화 |
 
 ### 3. 커밋 메시지 컨벤션
-> 예시 
-<br>
 
-** 커밋 메시지는 type: message 형식을 따르며, 아래의 규칙을 따릅니다. **  
+** 커밋 메시지는 type: message 형식을 따르며, 아래의 규칙을 따른다. **
 
 **제목 규칙**
 
-- 제목은 다음 대소문자 스타일 중 하나를 따라야 합니다:
-    - sentence-case
-    - start-case
-    - pascal-case
-    - upper-case
-    - lower-case
-- 제목 끝에 마침표(.)를 사용하지 않습니다.
-- 제목은 최소 5자 이상이어야 합니다.
-- 전체 헤더는 72자를 초과하지 않아야 합니다.
+- 제목은 다음 대소문자 스타일 중 하나를 따라야 한다:
+  - sentence-case
+  - start-case
+  - pascal-case
+  - upper-case
+  - lower-case
+- 제목 끝에 마침표(.)를 사용하지 않는다.
+- 제목은 최소 5자 이상이어야 한다.
+- 전체 헤더는 72자를 초과하지 않아야 한다.
 
-타입 | 설명
--- | --
-build | 
-chore | 
-content | 
-docs | 
-feat | 
-fix | 
-refactor | 
-style | 
-test | 
-deploy | 
+| 타입 | 설명 |
+| --- | --- |
+| build | 빌드 관련 파일 수정 |
+| chore | 설정, 패키지 매니저 등 변경 |
+| content | 마니또 미션 콘텐츠 추가/수정 |
+| docs | 문서 관련 변경 |
+| feat | 기능 개발 |
+| fix | 버그 수정 |
+| refactor | 리팩토링 |
+| style | 코드 스타일 변경 |
+| test | 테스트 코드 관련 |
+| deploy | 배포 관련 작업 |
+
+<br>
 
 #### 커밋 메시지 형식
 <pre><code>type: 제목 (#이슈번호)
@@ -94,20 +101,21 @@ deploy |
 </code></pre>
 
 예시
-<pre><code>feat: 기능 요약 (#이슈번호)
+```
+feat: 마니또 매칭 API 구현 (#12)
 
-기능에 대한 간단한 설명 추가
-
-</code></pre>
+마니또 랜덤 매칭 로직 구현 및 테스트 코드 추가
+```
 
 ### 4. 추가 규칙
 > 예시 <br>
 <ul>
-<li>PR 제목은 커밋 메시지와 동일한 형식을 유지합니다.</li>
-<li>한 번의 PR은 하나의 목적을 가져야 합니다.</li>
-<li>코드 리뷰를 거친 후 병합을 수행합니다.</li>
+<li>PR 제목은 커밋 메시지와 동일한 형식을 유지한다.</li>
+<li>한 번의 PR은 하나의 목적을 가져야 한다.</li>
+<li>코드 리뷰를 거친 후 병합을 수행한다.</li>
+<li>이슈 트래킹은 GitHub Issues 사용한다. </li>
 </ul>
-<p>이 컨벤션을 준수하여 팀의 코드 품질을 유지하고 원활한 협업을 진행합시다!</p>
+<p>이 컨벤션을 준수하여 팀의 코드 품질을 유지하고 원활한 협업을 진행함.</p>
 <!-- notionvc: template-id-placeholder -->
 
 <br />
@@ -130,17 +138,23 @@ deploy |
 <br />
 
 ## 배포 환경 및 CI/CD 파이프라인
-> 관련 구성 및 파이프라인 설명 작성
+- **배포 환경**: AWS EC2 + RDS + S3
+- **Docker** 기반 환경 구성
+- **CI/CD**: Jenkins + Docker + AWS CodeDeploy
+- **Jenkins 구성**
+  - GitHub Webhook을 통해 코드 변경 감지
+  - Jenkins Pipeline을 사용하여 빌드 및 테스트 자동화
+  - Docker 이미지 빌드 및 DockerHub로 푸시
+  - AWS CodeDeploy를 통해 EC2로 무중단 배포
+- **배포 전략**: Blue/Green 또는 Rolling Deployment 기반 무중단 배포
 
 <br />
 
 ## 코드 품질 관리 도구
-> 예시 <br>
-
 | 도구 | 역할 | 목적 |
-|------|-------------|-------------|
-| .editorconfig |  |  |
-| Checkstyle |  |  |
-| JaCoCo |  |  |
-| Java Test Fixtures |  |  |
-| SonarQube |  |  |
+| --- | --- | --- |
+| .editorconfig | 코드 스타일 통일 | 팀 내 코드 일관성 유지 |
+| Checkstyle | 코드 규칙 검증 | Java 코드 품질 유지 |
+| JaCoCo | 테스트 커버리지 측정 | 테스트 범위 확인 |
+| Java Test Fixtures | 테스트 코드 재사용 | 테스트 코드 간결화 |
+| SonarQube | 정적 분석 | 코드 스멜 및 보안 이슈 탐지 |
