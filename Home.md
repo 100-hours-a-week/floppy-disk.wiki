@@ -1,7 +1,7 @@
 Welcome to the floppy-disk wiki!
 # 프로젝트 이름
 
-### 프로젝트 기간: YYYY.MM.DD ~ (예: 2025.00.00 ~ ) <br>
+### 프로젝트 기간: 2025.03.31 ~ 2025.08.01 <br>
 ### [서비스 바로가기](your-link)
 
 <br>
